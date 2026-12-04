@@ -3,7 +3,7 @@
   "type": "theme",
   "name": "Graphite Islands",
   "description": "Графит OMNEX, собранный в островки: меню, чат и кнопки инструментов — отдельные скруглённые панели с тонкой рамкой и мягкой тенью.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "base": "dark",
   "colors": {
     "bg": "#111214",
@@ -13,17 +13,17 @@
     "line": "#26292e",
     "fg": "#f3f3f4",
     "muted": "#9a9ea6",
-    "faint": "#6e727a",
+    "faint": "#80848c",
     "accent": "#f3f3f4",
     "accent-hi": "#ffffff",
     "on-accent": "#0e0f11",
     "canvas": "#08090a"
   },
   "style": {
-    "radius": 1.5,
+    "radius": 1.25,
     "islands": {
-      "gap": 10,
-      "radius": 20,
+      "gap": 8,
+      "radius": 16,
       "main": true,
       "outline": true
     }
